@@ -1,18 +1,18 @@
-#Welcome to the scraperTCVD wiki!
+# Welcome to the scraperTCVD wiki!
 
 This project is carried by a one-man team. The developer is Pedro Galan (mailto://pedrogalan@uoc.edu)
 
 The target of this wiki is support the delivering of an university assignment related to the subject "Data typology and data lify cycle". The main topic of this deliver is build a dataset using scrapping techniques and code the scraper needed to do it. In this site we could find the files associated to this deliver. Below there is a description for every file:
 
-Scraper.py 
+* Scraper.py 
 
 The code of the scraper used. Is able to scrap the 62 pages that contains the data used to construct the dataset and write it down to a file in a .csv format
 
-Data.csv
+* Data.csv
 
 The dataset build. Contains information about university degrees related to year 2016.
 
-Readme.md
+* Readme.md
 
 Information about updates and changes in the files in this site
 
