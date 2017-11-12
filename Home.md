@@ -3,7 +3,7 @@
 This project is carried by a one-man team. The developer is Pedro Galan ([pedrogalan@uoc.edu](mailto://pedrogalan@uoc.edu))
 
 ![Dataset snapshot](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/img/snapshot.jpg)
-#### 2016 UABDegrees Dataset snapshot
+                     2016 UABDegrees Dataset snapshot
 
 The target of this wiki is support the delivering of an university assignment related to the subject "Data typology and data lify cycle". The main topic of this deliver is build a dataset using scrapping techniques and code the scraper needed to do it. In this site we could find the files associated to this deliver. Below there is a description for every file:
 
