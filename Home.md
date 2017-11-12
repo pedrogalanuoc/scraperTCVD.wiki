@@ -16,3 +16,12 @@ The dataset built. Contains information about university degrees related to year
 
 Information about updates and changes in the files in this site
 
+* Preguntes Pràctica1.pdf
+
+Text containing the author's answers for the questions required in the TCVD subject.
+
+* LICENSE
+
+Information about the license of the Dataset contained in this repository
+
+
