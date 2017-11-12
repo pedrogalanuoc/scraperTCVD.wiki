@@ -8,7 +8,7 @@ The target of this wiki is support the delivering of an university assignment re
 
 The code of the scraper used. Is able to scrap the 139 pages that contains the data used to construct the dataset and write it down to a file in a .csv format
 
-* 2016-UABDegrees.csv
+* [2016-UABDegrees.csv](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/2016-UABDegrees.csv)
 
 The dataset built. Contains information about university degrees related to year 2016.
 
