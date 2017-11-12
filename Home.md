@@ -16,7 +16,7 @@ The dataset built. Contains information about university degrees related to year
 
 Information about updates and changes in the files in this site
 
-* Preguntes Pràctica1.pdf
+* [Preguntes Pràctica1.pdf](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/Preguntes%20Practica1.pdf)
 
 Text containing the author's answers for the questions required in the TCVD subject.
 
