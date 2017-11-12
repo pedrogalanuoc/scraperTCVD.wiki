@@ -20,7 +20,7 @@ Information about updates and changes in the files in this site
 
 Text containing the author's answers for the questions required in the TCVD subject.
 
-* LICENSE
+* [LICENSE](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/LICENSE)
 
 Information about the license of the Dataset contained in this repository
 
