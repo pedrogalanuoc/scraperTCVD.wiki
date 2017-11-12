@@ -4,7 +4,7 @@ This project is carried by a one-man team. The developer is Pedro Galan ([pedrog
 
 The target of this wiki is support the delivering of an university assignment related to the subject "Data typology and data lify cycle". The main topic of this deliver is build a dataset using scrapping techniques and code the scraper needed to do it. In this site we could find the files associated to this deliver. Below there is a description for every file:
 
-* /code/Scraper.py 
+* [/code/Scraper.py](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/code/scraper.py) 
 
 The code of the scraper used. Is able to scrap the 139 pages that contains the data used to construct the dataset and write it down to a file in a .csv format
 
