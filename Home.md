@@ -12,7 +12,7 @@ The code of the scraper used. Is able to scrap the 139 pages that contains the d
 
 The dataset built. Contains information about university degrees related to year 2016.
 
-* Readme.md
+* [README.md](https://github.com/pedrogalanuoc/scraperTCVD/blob/master/README.md)
 
 Information about updates and changes in the files in this site
 
